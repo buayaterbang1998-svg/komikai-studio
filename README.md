@@ -1,24 +1,12 @@
 # KomikAI Studio
 
-A browser-based Indonesian AI comic creator.
+Mobile-friendly Indonesian AI comic creator for fictional adult characters aged 18+.
 
-## Features
-- Generate multi-panel Indonesian comic scripts with separate narration and character dialogue.
-- Create non-explicit illustrations using the Pollinations image endpoint.
-- Edit narration and visual prompts, then regenerate individual panel images.
-- Save work in browser local storage and export the comic as JSON.
-- Responsive layout for phones and desktop.
+- Story and dialogue: APIsFreeLLM OpenAI-compatible API, model `free-ai`.
+- Illustrations: Pollinations image endpoint (best effort; availability may vary).
+- Projects are saved in this browser using localStorage.
+- Content scope: adult romance and sensual themes without explicit sexual acts, explicit nudity, or pornography.
 
-## Services
-- Text generation: APIsFreeLLM OpenAI-compatible endpoint, model `free-ai`, no API key.
-- Image generation: Pollinations image endpoint. Availability and response time may vary.
+GitHub Actions deploys the Vite app to GitHub Pages. In **Settings → Pages**, choose **GitHub Actions** as the source.
 
-## Publish
-A GitHub Actions workflow deploys the root folder to GitHub Pages on pushes to `main`.
-
-In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-
-## Content scope
-Designed for fictional adult characters aged 18+ and non-explicit romance. It does not generate explicit nudity or graphic sexual content.
-
-Stories are saved in the current browser only. Export JSON backups if you want to keep them elsewhere.
+Local development: `npm install`, then `npm run dev`. Build: `npm run build`.
